@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập X</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-wrapper">
+    <div class="login-container">
+      <img src="x-logo.png" alt="Logo X" class="logo">
+      <h2>Đăng nhập vào X</h2>
+      <form id="loginForm">
+        <div class="input-group">
+          <input type="text" id="username" placeholder="Tên đăng nhập hoặc email" required>
+        </div>
+        <div class="input-group">
+          <input type="password" id="password" placeholder="Mật khẩu" required>
+        </div>
+        <button type="submit" class="btn-primary">Đăng nhập</button>
+        <p class="forgot"><a href="#">Quên mật khẩu?</a></p>
+        <p id="errorMsg" class="error"></p>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
